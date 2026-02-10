@@ -26,27 +26,27 @@ typora-copy-images-to: ../../media/theme/Liquid
     <img alt="issues closed" src="https://img.shields.io/github/issues-closed/ruiyangzhou01/liquid"/>
 </p>
 
-[English Readme](https://github.com/ruiyangzhou01/Liquid/blob/main/README.md) • [中文自述文件](https://github.com/ruiyangzhou01/Liquid/blob/main/README_zh.md)
+[English](https://github.com/ruiyangzhou01/Liquid/blob/main/README.md) • [中文](https://github.com/ruiyangzhou01/Liquid/blob/main/README_zh.md) • [Deutsch](https://github.com/ruiyangzhou01/Liquid/blob/main/README_de.md) • [Español](https://github.com/ruiyangzhou01/Liquid/blob/main/README_es.md) • [Français](https://github.com/ruiyangzhou01/Liquid/blob/main/README_fr.md)
 
-A nice theme for Typora, inspired by [Microsoft Fluent Design](https://www.microsoft.com/design/fluent/#/) and [Purple Theme](https://github.com/hliu202/typora-purple-theme). This theme provides outstanding visual effects for Windows 11.
+Liquid is a Typora theme inspired by [Microsoft Fluent Design](https://www.microsoft.com/design/fluent/#/) and the [Purple Theme](https://github.com/hliu202/typora-purple-theme). It aims to deliver a modern Windows 11 look with gradients, mica material, and rounded rectangles.
 
 ## Features
 
-- Colorful Indication
-- Gradient
-- Mica Material
-- Rounded Rectangle
-- Multi-Mode
+- Colorful indicators
+- Gradients
+- Mica material
+- Rounded rectangles
+- Multiple modes
 
 ## Support List
 
 - System: Windows 11 and Windows 10.
-- Mode: Light Mode, Dark Mode, Ink Mode and Ink Dark Mode.
-- Language: English and Chinese.
+- Modes: Light Mode, Dark Mode, Ink Mode, and Ink Dark Mode.
+- Languages: English and Chinese.
 
 ## Screenshots
 
-Liquid Theme aims to provide an excellent visual effect with Typora in Windows 11. I use the elements of modern UI such as Gradient, Mica, and Rounded Rectangle. This theme support both English and Chinese, providing Light Mode, Dark Mode, Ink Mode and Ink Dark Mode.
+Liquid Theme aims to provide a modern Windows 11 visual experience in Typora. It uses UI elements such as gradients, mica material, and rounded rectangles. The theme supports English and Chinese, and it provides Light Mode, Dark Mode, Ink Mode, and Ink Dark Mode.
 
 ![preview](./media/theme/liquid/preview.png)
 
@@ -68,7 +68,7 @@ Liquid Theme aims to provide an excellent visual effect with Typora in Windows 1
 
 ### Ink Mode & Ink Dark Mode
 
-Many people use the 2-in-1 PC such as Microsoft Surface, to study and write, or they are just in favor of handwritten fonts, then Ink Mode provides them with a chance to write and read in handwritten fonts in Typora.
+If you use a 2-in-1 PC such as Microsoft Surface for study or writing, or you simply prefer handwritten fonts, Ink Mode provides a handwriting-style reading and writing experience in Typora.
 
 ![ink-preview1](/media/theme/liquid/ink-preview1.png)
 
@@ -78,20 +78,20 @@ Many people use the 2-in-1 PC such as Microsoft Surface, to study and write, or 
 
 ## How to install
 
-1. Download the `Liquid.zip` from the [Releases](https://github.com/ruiyangzhou01/Liquid/releases) in [Liquid repository](https://github.com/ruiyangzhou01/Liquid/).
-2. Open Typora setting, in **Preferences**, click on **Appearance**, then on **Open Theme Folder**.
+1. Download `Liquid.zip` from the [Releases](https://github.com/ruiyangzhou01/Liquid/releases) page of the [Liquid repository](https://github.com/ruiyangzhou01/Liquid/).
+2. Open Typora settings. In **Preferences**, select **Appearance**, then click **Open Theme Folder**.
 3. Unzip `Liquid.zip` into the Theme Folder.
 4. Restart Typora.
-5. Select the Liquid themes from the **Themes** menu in Typora.
-6. Open `Demo.md` to see local render effect.
+5. Select the Liquid theme from the **Themes** menu in Typora.
+6. Open `Demo.md` to preview the local rendering.
 
 ### Attention
 
-You need to install "liquid/FZSJ-SGLDXMHJW.TTF" font into your PC for rendering Chinese characters in Ink Mode.
+Install the `liquid/FZSJ-SGLDXMHJW.TTF` font on your PC to render Chinese characters in Ink Mode.
 
 ### Secondary Development Guidance
 
-Turn to [Document](https://github.com/ruiyangzhou01/Liquid/blob/main/doc/Document.md) to find how to make your custom configuration for Liquid Theme.
+See [Document](https://github.com/ruiyangzhou01/Liquid/blob/main/doc/Document.md) for guidance on customizing the Liquid Theme.
 
 ## License
 
